@@ -16,6 +16,10 @@ from typing import Any
 import httpx
 import pytest
 
+from typing import Any
+
+import httpx
+
 from run_agent import AIAgent
 
 
